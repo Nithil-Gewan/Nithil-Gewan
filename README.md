@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋
+
+I'm a passionate **Backend Developer** specializing in the **MERN stack**. I love building scalable web applications and working with modern JavaScript technologies.
+
+---
+
+## 👨‍💻 Skills
+
+- **Languages & Frameworks:**  
+  `Node.js`, `JavaScript`, `TypeScript`, `React`
+
+- **Databases:**  
+  `MongoDB`, `PostgreSQL`
+
+- **APIs:**  
+  `RESTful APIs`, `GraphQL`
+
+---
+
+## 📝 Bio
+
+Backend developer | MERN stack developer | Node.js developer
+
+---
+
+## 🌱 Hobbies
+
+- Coding 💻
+- Traveling 🌏
+- Foodie 🍜
+
+---
 
 <!--
-**Nithil-Gewan/Nithil-Gewan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+No public projects or repositories yet!
 -->
